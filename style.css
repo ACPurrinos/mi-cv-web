@@ -1,0 +1,265 @@
+body {
+  margin: 0;
+  font-family: 'Roboto', "Segoe UI", Tahoma, sans-serif;
+  background-color: #f4f5f7;
+  color: #333;
+}
+
+main {
+  display: flex;
+  width: 100%;
+  max-width: 1200px;
+  margin: 20px auto;
+  gap: 0;
+  box-shadow: 0 0 15px rgba(0,0,0,0.05);
+  background-color: #fff;
+  border-radius: 6px;
+}
+
+
+aside {
+  width: 30%;
+  background-color: #8d8d8d; 
+  padding: 30px 20px;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+  border-radius: 6px 0 0 6px;
+}
+
+#fotoCV {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+#fotoCV img {
+  max-width: 120px;
+  height: auto;
+  border-radius: 50%;
+  border: 2px solid #fff;
+}
+
+.aside__block {
+  width: 100%;
+}
+
+.aside__block h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  color: #fff;
+  border-bottom: 1px solid rgba(255,255,255,0.3);
+  padding-bottom: 4px;
+}
+
+.aside__block ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.aside__block li {
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  display: flex;
+  align-items: center;
+  color: #fff;
+}
+
+.material-icons {
+  vertical-align: middle;
+  margin-right: 6px;
+  font-size: 14px;
+  font-weight: 400;
+  color: #fff;
+}
+
+.linkedin-icon {
+  vertical-align: middle;
+  margin-right: 6px;
+  font-size: 16px;
+  color: #fff;
+}
+
+
+section {
+  width: 70%;
+  padding: 30px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 35px;
+  background-color: #fff;
+}
+
+#portada {
+  width: 100%;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+#portada h1 {
+  font-size: 2rem;
+  margin: 0;
+  color: #222;
+}
+
+#portada h4 {
+  font-size: 1.2rem;
+  font-weight: normal;
+  color: #666;
+  margin-top: 5px;
+}
+
+#portada hr {
+  margin: 10px auto;
+  border: 0;
+  height: 3px;
+  background: #e07b6c; /* coral */
+  width: 60px;
+  border-radius: 2px;
+}
+
+
+section h3 {
+  font-size: 1.4rem;
+  color: #e07b6c; /* coral para headings */
+  margin-bottom: 10px;
+  border-bottom: 2px solid #ccc;
+  padding-bottom: 4px;
+  width: 100%;
+}
+
+
+.section__summary {
+  width: 100%;
+  background-color: #f9f9f9;
+  padding: 10px 15px;
+  border-radius: 6px;
+}
+
+.section__summary p {
+  margin: 5px 0;
+  text-align: justify;
+  line-height: 1.6;
+}
+
+
+.section__experience,
+.section__education {
+  width: 100%;
+  background-color: #f9f9f9;
+  padding: 10px 15px;
+  border-radius: 6px;
+}
+
+.div__experience:not(:last-child) {
+  margin-bottom: 40px;
+}
+
+
+
+.div__experience ul,
+.education__item ul,
+.education__category ul {
+  list-style: none;   
+  padding-left: 1em;  
+  margin: 5px 0 0 0;
+}
+
+.div__experience li,
+.education__item li,
+.education__category li {
+  position: relative;
+  margin-bottom: 8px;
+  line-height: 1.5;
+  padding-left: 1em; 
+}
+
+.div__experience li::before,
+.education__item li::before,
+.education__category li::before {
+  content: "•";        
+  color: #e07b6c;     
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+}
+
+
+.div__experience-title,
+.education__title {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+
+}
+
+.div__experience-title h4,
+.education__title h4 {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.div__experience-title p,
+.education__title p {
+  font-size: 0.9rem;
+  color: #777;
+  margin: 0;
+}
+
+.div__experience h4:nth-of-type(2),
+.education__item h4:nth-of-type(2) {
+  margin: 5px 0;
+  font-style: italic;
+  color: #555;
+}
+
+/* =======================
+   MEDIA QUERY RESPONSIVE
+   ======================= */
+@media screen and (max-width: 768px) {
+  main {
+    flex-direction: column;
+  }
+
+  aside, section {
+    width: 100%;
+    padding: 20px 15px;
+    align-items: flex-start;
+  }
+
+  .div__experience-title,
+  .education__title {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+
+  #fotoCV {
+    justify-content: center;
+    margin-bottom: 20px;
+  }
+
+  #fotoCV img {
+    max-width: 100px;
+  }
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
