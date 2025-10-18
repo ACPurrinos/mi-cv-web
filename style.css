@@ -1,8 +1,25 @@
+* {
+  box-sizing: border-box;
+}
+
 body {
   margin: 0;
   font-family: 'Roboto', "Segoe UI", Tahoma, sans-serif;
   background-color: #f4f5f7;
   color: #333;
+}
+
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+
+a {
+  text-decoration: none; 
+  color: inherit;         
 }
 
 main {
@@ -19,7 +36,9 @@ main {
 
 aside {
   width: 30%;
-  background-color: #8d8d8d; 
+  /*background-color: #8d8d8d;*/
+  background-color: #827f84;
+ 
   padding: 30px 20px;
   color: #fff;
   display: flex;
@@ -33,14 +52,15 @@ aside {
   width: 100%;
   display: flex;
   justify-content: center;
-  margin-bottom: 20px;
+  margin-bottom: 6rem;
 }
 
 #fotoCV img {
   max-width: 120px;
   height: auto;
   border-radius: 50%;
-  border: 2px solid #fff;
+  border: 2px solid whitesmoke;
+  font-weight: 700;
 }
 
 .aside__block {
@@ -93,7 +113,7 @@ section {
   flex-direction: column;
   align-items: flex-start;
   gap: 35px;
-  background-color: #fff;
+  background-color:whitesmoke;
 }
 
 #portada {
@@ -120,6 +140,7 @@ section {
   border: 0;
   height: 3px;
   background: #e07b6c; /* coral */
+  background:#3c1e7d;
   width: 60px;
   border-radius: 2px;
 }
@@ -128,6 +149,7 @@ section {
 section h3 {
   font-size: 1.4rem;
   color: #e07b6c; /* coral para headings */
+  color: #3c1e7d;
   margin-bottom: 10px;
   border-bottom: 2px solid #ccc;
   padding-bottom: 4px;
@@ -155,6 +177,7 @@ section h3 {
   background-color: #f9f9f9;
   padding: 10px 15px;
   border-radius: 6px;
+  text-align: justify;
 }
 
 .div__experience:not(:last-child) {
@@ -178,13 +201,15 @@ section h3 {
   margin-bottom: 8px;
   line-height: 1.5;
   padding-left: 1em; 
+  text-align: justify;
 }
 
 .div__experience li::before,
 .education__item li::before,
 .education__category li::before {
   content: "•";        
-  color: #e07b6c;     
+  color: #e07b6c; 
+  color: #3c1e7d;    
   font-weight: bold;
   position: absolute;
   left: 0;
@@ -223,16 +248,31 @@ section h3 {
 /* =======================
    MEDIA QUERY RESPONSIVE
    ======================= */
-@media screen and (max-width: 768px) {
-  main {
+
+
+
+
+   @media screen and (max-width: 768px) {
+  
+  body{
+    margin: 0;
+  }
+  
+    main {
     flex-direction: column;
+    gap: 0;
+    margin: 0;
+    
   }
 
-  aside, section {
+  aside {
     width: 100%;
-    padding: 20px 15px;
-    align-items: flex-start;
+    padding: 3rem 1.5rem; /* <-- quitamos padding izquierdo y derecho */
+    margin: 0;
+    align-items: center; /* o flex-start si preferís el contenido alineado a la izquierda */
   }
+
+   
 
   .div__experience-title,
   .education__title {
@@ -243,15 +283,26 @@ section h3 {
 
   #fotoCV {
     justify-content: center;
-    margin-bottom: 20px;
+    margin-bottom: 3rem;
   }
 
   #fotoCV img {
     max-width: 100px;
   }
 
-
+  section > div {
+  margin-bottom: 30px;
 }
+
+#portada {
+  
+  padding-top: 3rem;
+}
+   }
+
+
+
+
 
 
 
